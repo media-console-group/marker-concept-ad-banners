@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Marker Therapeutics, Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&amp;family=Montserrat:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  Marker Therapeutics, Inc. — IR display banner, 300x600 — Concept D: Corporate site / brand-native.
+  Promotes: https://media-console-group.github.io/marker-ir-concept/
+  Styled from the company's own CORPORATE website (https://markertherapeutics.com/), not the IR
+  landing page that Concepts A-C are built from: its white header + logo
+  lockup, heading/body fonts, palette, accent underline bars, button style
+  and footer strip. "Homepage in miniature": each slide is one module of the
+  corporate homepage, alternating photo and light grounds. Marker's build uses: 1 hero -> 2 light stats section -> 3 text module under a photo -> 4 news band.
+  Module classes (m-hero / m-stats / m-split / m-band) and the shared parts
+  (d-stat, d-list, d-arrows) live in style.css; every colour is a :root token
+  filled from brand.json "corp". Marker's build: hero, light stats section, text module under a photo, news band. Photos are the site's own photography, cropped into assets/;
+  assets/logo.svg is the site's own logo file. Every claim comes from the
+  project fact sheet (.tmp/facts.md).
+-->
+
+<div id="banner" aria-label="Marker Therapeutics, Inc. investor relations advertisement">
+
+  <div id="slides">
+
+    <!-- Slide 1 — Overview -->
+    <section class="slide m-hero" data-index="0">
+      <!-- Module: homepage hero (blue field, teal spaced-caps eyebrow, white bold caps title), on the site's
+           About-page photo. Facts: homepage tagline; IR page (six antigens; 200+ patients enrolled). -->
+      <img class="d-photo" src="assets/slide-1.jpg" alt="Company image: three scientists at work in a laboratory">
+      <div class="hero-panel">
+        <p class="h-eyebrow">Marker Therapeutics</p>
+        <h2>Advancing novel T&#8209;cell therapies for blood cancers and solid tumors</h2>
+        <div class="d-stats">
+          <div class="d-stat">
+            <p class="d-value">6</p>
+            <p class="d-label">Tumor antigens targeted by MT-601</p>
+          </div>
+          <div class="d-stat">
+            <p class="d-value">200+</p>
+            <p class="d-label">Patients enrolled in MAR-T trials</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 2 — Clinical data -->
+    <section class="slide m-stats" data-index="1">
+      <!-- Module: the site's light section with a blue bold heading and teal accent bars (homepage "Clinical Trials").
+           Facts: Aug 26, 2025 8-K (data cutoff June 2025), restated in the Dec 1, 2026 release. -->
+      <div class="stats-head">
+        <p class="s-eyebrow">Phase 1 APOLLO &middot; interim</p>
+        <h2>Responses in heavily pretreated lymphoma</h2>
+        <p>Relapsed after, or ineligible for, CD19 CAR&#8209;T: 12 evaluable non-Hodgkin lymphoma patients, median five prior lines. Data cutoff June 2025, as reported by the company.</p>
+      </div>
+      <div class="d-stats">
+        <div class="d-stat">
+          <p class="d-value">66% <span class="d-vs">(8/12)</span></p>
+          <p class="d-label">Objective response rate</p>
+        </div>
+        <div class="d-stat">
+          <p class="d-value">50% <span class="d-vs">(6/12)</span></p>
+          <p class="d-label">Complete response rate</p>
+        </div>
+        <div class="d-stat">
+          <p class="d-value">0</p>
+          <p class="d-label">Dose-limiting toxicities; no ICANS at 100&ndash;400M cells</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3 — Platform -->
+    <section class="slide m-split" data-index="2">
+      <!-- Module: homepage "Pioneering a Multi-Antigen Approach" text block, stacked under the site's Clinical
+           Trials page photo. Facts: homepage; IR page (Baylor trials; Kincellis manufacturing). -->
+      <figure class="split-fig">
+        <img class="split-photo" src="assets/slide-3.jpg" alt="Company image: a scientist pipetting at a laboratory bench">
+      </figure>
+      <div class="split-card">
+        <h2>Pioneering a Multi&#8209;Antigen Approach</h2>
+        <ul class="d-list">
+          <li>Natural T cells, with no genetic modification, designed to recognize six tumor antigens at once.
+            <ul class="d-arrows">
+              <li>Developed at Baylor College of Medicine</li>
+              <li>150+ patients in seven Baylor trials</li>
+              <li>cGMP manufacturing partner in Texas</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Slide 4 — Grants -->
+    <section class="slide m-band" data-index="3">
+      <!-- Module: homepage News band (bg-home-news: the well-plate photo under the blue-to-teal gradient).
+           Facts: Nov 19, 2026 8-K (CPRIT); Dec 1, 2026 release (Department of War; "more than $22 million"). -->
+      <img class="d-photo" src="assets/slide-4.jpg" alt="Company image: a laboratory well plate held up to the light">
+      <div class="band-content">
+        <p class="h-eyebrow">News &middot; Nov&ndash;Dec 2026</p>
+        <h2>Grants to advance MT&#8209;601 in Phase 2 APOLLO</h2>
+        <div class="d-stats">
+          <div class="d-stat">
+            <p class="d-value">$16.2M</p>
+            <p class="d-label">CPRIT, one of 12 from 207 applications</p>
+          </div>
+          <div class="d-stat">
+            <p class="d-value">$4.2M</p>
+            <p class="d-label">U.S. Department of War</p>
+          </div>
+        </div>
+        <p class="band-note">More than $22M in non-dilutive funding for MT-601 in lymphoma, per the company. Phase 2 is planned.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- Persistent chrome — the corporate site's header, never rotates -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <img id="logo" src="assets/logo.png" alt="Marker Therapeutics, Inc." width="104" height="28">
+    <span id="ticker">NASDAQ:&nbsp;MRKR</span>
+  </header>
+
+  <!-- Slider controls: round navy buttons, like the homepage slider's pause control -->
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: Clinical data"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: Platform"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Grants"></button>
+    </div>
+
+    <!-- The corporate site's .btn: radius/gradient border from brand.json corp, arrow after the label -->
+    <a href="#" id="cta">
+      <span>Investors/Media</span>
+      <svg id="cta-arrow" viewBox="0 0 24 25" aria-hidden="true"><path d="M12 4.18066L10.585 5.59566L16.17 11.1807H4V13.1807H16.17L10.585 18.7657L12 20.1807L20 12.1807L12 4.18066Z"/></svg>
+    </a>
+
+    <!-- The corporate site's footer strip, carrying the required forward-looking-statements line -->
+    <p id="fls"><span>Investigational; no approved products. APOLLO data are interim Phase 1, company-reported. Grant amounts are award notices. Forward-looking statements, incl. trial timing and results and grant funding. See SEC filings for risk factors.</span></p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
